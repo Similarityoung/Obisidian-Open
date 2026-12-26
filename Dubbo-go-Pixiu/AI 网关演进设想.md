@@ -9,6 +9,7 @@ categories:
   - Dubbo
 tags:
   - mcp
+ai_index: true
 ---
 
 # AI 网关演进设想

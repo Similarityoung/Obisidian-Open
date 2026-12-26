@@ -9,6 +9,7 @@ categories:
   - Dubbo
 tags:
   - grpc
+ai_index: true
 ---
 
 # Dubbo-go 双向流连接排查

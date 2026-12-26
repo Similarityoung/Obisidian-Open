@@ -8,6 +8,7 @@ draft: false
 source: https://openai.com/zh-Hans-CN/index/harness-engineering/
 categories:
   - Agent
+ai_index: true
 ---
 
 # Harness Engineering 阅读思考

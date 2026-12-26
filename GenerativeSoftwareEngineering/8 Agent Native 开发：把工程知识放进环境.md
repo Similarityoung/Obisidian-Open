@@ -7,6 +7,7 @@ date: 2026-10-15T00:36:00+08:00
 draft: false
 categories:
   - Engineering
+ai_index: true
 ---
 
 # 8 Agent Native 开发：把工程知识放进环境

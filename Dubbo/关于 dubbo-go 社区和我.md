@@ -7,6 +7,7 @@ date: 2026-05-28T11:26:01+08:00
 draft: false
 categories:
   - Dubbo
+ai_index: true
 ---
 ## 自我介绍
 

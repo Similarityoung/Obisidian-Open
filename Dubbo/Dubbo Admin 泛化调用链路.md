@@ -9,6 +9,7 @@ categories:
   - Dubbo
 tags:
   - dubbo-admin
+ai_index: true
 ---
 
 # Dubbo Admin 泛化调用链路

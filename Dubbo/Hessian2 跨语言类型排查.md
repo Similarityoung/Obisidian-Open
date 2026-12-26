@@ -7,6 +7,7 @@ date: 2025-04-03T21:17:51+08:00
 draft: false
 categories:
   - Dubbo
+ai_index: true
 ---
 
 # Hessian2 跨语言类型排查

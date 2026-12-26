@@ -9,6 +9,7 @@ categories:
   - Dubbo
 tags:
   - mcp
+ai_index: true
 ---
 
 # MCP 授权设计
