@@ -9,6 +9,7 @@ categories:
   - Dubbo
 tags:
   - grpc
+ai_index: true
 ---
 
 # gRPC 双向流代理设计

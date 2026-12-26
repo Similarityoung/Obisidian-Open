@@ -7,6 +7,7 @@ date: 2026-10-12T16:52:00+08:00
 draft: false
 categories:
   - Engineering
+ai_index: true
 ---
 
 # 4 软件仓库管理：Agent 时代的版本控制

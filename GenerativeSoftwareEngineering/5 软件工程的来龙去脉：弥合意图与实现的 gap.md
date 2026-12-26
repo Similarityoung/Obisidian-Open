@@ -7,6 +7,7 @@ date: 2026-10-13T11:20:00+08:00
 draft: false
 categories:
   - Engineering
+ai_index: true
 ---
 
 # 5 软件工程的来龙去脉：弥合意图与实现的 gap

@@ -7,6 +7,7 @@ date: 2026-04-06
 draft: false
 categories:
   - Dubbo
+ai_index: true
 ---
 
 # Cluster 热路径优化方案

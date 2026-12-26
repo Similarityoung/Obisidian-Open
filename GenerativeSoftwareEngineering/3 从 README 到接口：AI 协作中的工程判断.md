@@ -7,6 +7,7 @@ date: 2026-10-05T13:06:22+08:00
 draft: false
 categories:
   - Engineering
+ai_index: true
 ---
 
 # 3 从 README 到接口：AI 协作中的工程判断

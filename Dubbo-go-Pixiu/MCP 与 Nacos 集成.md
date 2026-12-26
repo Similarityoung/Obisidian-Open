@@ -9,6 +9,7 @@ categories:
   - Dubbo
 tags:
   - mcp
+ai_index: true
 ---
 
 # MCP 与 Nacos 集成
